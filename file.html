@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      background: #ff0000;
+      color: white;
+    }
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-right: 20px;
+    }
+    header input {
+      flex: 1;
+      padding: 5px 10px;
+      border-radius: 2px;
+      border: none;
+    }
+    header button {
+      margin-left: 10px;
+      padding: 5px 10px;
+      background: white;
+      color: #ff0000;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+    main {
+      display: flex;
+    }
+    aside {
+      width: 200px;
+      background: #fff;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+    aside li {
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+    .video-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .video-card {
+      background: white;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+    .video-card img {
+      width: 100%;
+    }
+    .video-card h3 {
+      margin: 10px;
+      font-size: 1rem;
+    }
+    .video-card p {
+      margin: 0 10px 10px 10px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">YT Clone</div>
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </header>
+
+  <main>
+    <aside>
+      <ul>
+        <li>Home</li>
+        <li>Trending</li>
+        <li>Subscriptions</li>
+        <li>Library</li>
+      </ul>
+    </aside>
+
+    <section class="video-grid">
+      <!-- Many sample videos -->
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/3JZ_D3ELwOQ/hqdefault.jpg" alt="Video 1">
+        <h3>Cool Skateboard Tricks</h3>
+        <p>SkaterTube • 1.2M views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/W6NZfCO5SIk/hqdefault.jpg" alt="Video 2">
+        <h3>Learn JavaScript in 10 Minutes</h3>
+        <p>Code Academy • 850K views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/L_jWHffIx5E/hqdefault.jpg" alt="Video 3">
+        <h3>Epic Fails Compilation</h3>
+        <p>FunnyStuff • 2.3M views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/5qap5aO4i9A/hqdefault.jpg" alt="Video 4">
+        <h3>Relaxing Lo-Fi Music</h3>
+        <p>Chill Beats • 500K views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/9bZkp7q19f0/hqdefault.jpg" alt="Video 5">
+        <h3>Gangnam Style Dance</h3>
+        <p>K-Pop Hits • 3.9B views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/kJQP7kiw5Fk/hqdefault.jpg" alt="Video 6">
+        <h3>Despacito Official Video</h3>
+        <p>Luis Fonsi • 8.2B views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/fRh_vgS2dFE/hqdefault.jpg" alt="Video 7">
+        <h3>Justin Bieber - Sorry</h3>
+        <p>Justin Bieber • 3.4B views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/2Vv-BfVoq4g/hqdefault.jpg" alt="Video 8">
+        <h3>Ed Sheeran - Perfect</h3>
+        <p>Ed Sheeran • 3B views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/OPf0YbXqDm0/hqdefault.jpg" alt="Video 9">
+        <h3>Uptown Funk - Bruno Mars</h3>
+        <p>Bruno Mars • 5B views</p>
+      </div>
+      <div class="video-card">
+        <img src="https://i.ytimg.com/vi/60ItHLz5WEA/hqdefault.jpg" alt="Video 10">
+        <h3>Alan Walker - Faded</h3>
+        <p>Alan Walker • 3.2B views</p>
+      </div>
+      <!-- Add more videos by duplicating the same block and changing the thumbnail/title/channel/views -->
+    </section>
+  </main>
+</body>
+</html>
